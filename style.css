@@ -785,8 +785,10 @@ footer .logo {
 
 .ct {
   display: grid;
-  grid-template-columns: repeat(3,1fr);
+  grid-template-columns: repeat(2,1fr);
   gap: 1.3rem;
+  max-width: 760px;
+  margin: 0 auto;
 }
 
 .ct a {
@@ -1141,4 +1143,16 @@ footer .lg {
   width: 56px;
   height: 56px;
   box-shadow: 0 0 0 3px rgba(255,255,255,.9);
+}
+
+.ct{justify-content:center}
+.ct a{display:flex;flex-direction:column;align-items:center}
+.ct .ic svg{display:block}
+
+footer .wrap>div{text-align:center}
+footer .wrap>div p{max-width:22rem;margin:.6rem auto 0}
+footer .logo{justify-content:center}
+footer h3{margin-top:0}
+
+@media (min-width:901px){footer .wrap{grid-template-columns:repeat(3,1fr);align-items:start}
 }
