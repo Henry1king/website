@@ -71,6 +71,7 @@ gr.onclick = e => {
   li.alt = p[1];
   lt.innerHTML = p[1];
   lc.textContent = p[2];
+  lo.href = "https://wa.me/2348037702907?text=" + encodeURIComponent("Hello Risa’s Kiddies, I’d like to order: " + p[1].replace(/&amp;/g, "and") + " (" + p[2] + ").");
   lb.classList.add("on");
   cl.focus();
 };
